@@ -1,0 +1,14 @@
+# Build outputs / binaries
+*.o
+*.obj
+*.exe
+*.out
+sms
+
+# Editor/OS
+.vscode/
+.DS_Store
+
+# Data file created by the app
+students.txt
+temp.txt
